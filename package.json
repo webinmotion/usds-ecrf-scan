@@ -1,0 +1,25 @@
+{
+  "name": "ecfr",
+  "version": "1.0.0",
+  "main": "index.js",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "client:dev": "npm run dev -w client",
+    "server:dev": "npm run dev -w server",
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "client": "*"
+  }
+}
